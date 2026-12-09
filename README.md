@@ -1,12 +1,12 @@
-<img src="console.svg" width="100%" alt="Wideband survey: 21 emitters over 180 days">
+<img src="console.svg" width="100%" alt="Wideband survey: 22 emitters over 180 days">
 
 ```math
 \begin{array}{cccccccccc}
 55023 & 27385 & 17551 & 36522 & 95651 & 88577 & 88571 & 57633 & 33475 & 48337 \\
 77859 & 15949 & 79355 & 09662 & 20275 & 32772 & 07341 & 19936 & 04026 & 14401 \\
-06301 & 35897 & 94607 & 19500 & 72565 & 47841 & 03368 & 56984 & 71186 & 47894 \\
-73767 & 00321 & 18428 & 50066 & 16676 & 11836 & 64886 & 73542 & 87411 & 17751 \\
-55147 & 52199 & 46872 & 81943
+06301 & 35897 & 94607 & 19500 & 72566 & 98642 & 91451 & 34185 & 58140 & 83230 \\
+59581 & 26857 & 02537 & 92943 & 99997 & 50536 & 71756 & 64006 & 23460 & 48015 \\
+78216 & 82887 & 72892 & 71943
 \end{array}
 ```
 
@@ -14,4 +14,4 @@
 \small c_i \equiv p_i + k_i \pmod{10} \qquad k = \mathrm{SHA256}(s \,\|\, i) \bmod 10
 ```
 
-<sub>180 d survey · 21 emitters · regenerated nightly</sub>
+<sub>180 d survey · 22 emitters · regenerated nightly</sub>
